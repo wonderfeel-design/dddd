@@ -636,6 +636,14 @@ html.nx-pal-hasctx #rec2362172923 {
     padding-right: var(--nx-grid-padding) !important;
     box-sizing: border-box !important;
 }
+/* Обёртка этого заголовка — .t-catalog__grid-cont_indent: на десктопе нативно
+   padding 0 40px (обнуляется только в мобильной раскладке). Вместе с
+   --nx-grid-padding у header_col давало +40px → заголовок стоял правее
+   сайдбара/карточек (замер при 1816px: заголовок 348, сайдбар 308). */
+#allrecords .t1291 .t-catalog__grid-cont.t1291__header_mobile_scroll {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+}
 #allrecords .t-catalog__sidebar {
     width: 260px !important;
     min-width: 260px !important;
